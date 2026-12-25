@@ -1,27 +1,26 @@
-# Hi, I'm Zhongkai Wang 👋
+# 伊斯特思百德 | East Thsbed
 
-I'm a university student interested in AI-assisted development, developer tools, and open source.
+**Independent Game Developer · AI Creator · Storyteller**
 
-I enjoy turning real problems I encounter while using AI coding tools into practical, open-source solutions.
+I study applied statistics and enjoy turning ideas into things people can actually use, play, and read. I work across AI-assisted development, interactive design, game prototyping, and fiction, taking projects from their first concept through testing and release.
 
-## 🔧 What I'm exploring
+## What I build
 
-- AI-assisted software development
-- Developer tools & automation
-- Prompt engineering for coding agents
-- Efficient and reliable AI workflows
-- Python & data analysis
+- 🎮 **Games & interactive experiences:** independently developed *肥狗酷跑* (TapTap) and *剧情分岔口* (WeChat Mini Games).
+- 🤖 **AI workflows:** AI-assisted coding, agent orchestration, developer tools, automation, and rapid prototyping.
+- 📊 **Applied statistics:** Python, data analysis, and experiments that connect quantitative thinking with product decisions.
+- 📚 **Fiction:** original stories and fan adaptations, shared for readers to explore.
 
-## 🚀 Open Source
+## Selected public projects
 
-I'm currently building open-source projects around AI developer experience.
+- [PatchGuard](https://github.com/wanjushoucangjia/patchguard) — a lightweight Git diff risk scanner for AI-assisted coding.
+- [DemoProof Skill](https://github.com/wanjushoucangjia/demoproof-skill) — reproducible, privacy-checked README demos.
+- [死侍改写复联5剧本 / Deadpool Rewrites Avengers 5](https://github.com/wanjushoucangjia/deadpool-rewrites-avengers-5) — an unofficial fan adaptation, freely available in Chinese and English.
 
-Projects will appear here as they are released.
+## My approach
 
-## 🧪 A small experiment
+Build thoughtfully. Test with real users. Learn from mistakes. Share what can be shared.
 
-Some projects on this profile explore a simple idea:
+---
 
-**Can AI coding agents identify real problems, build useful tools, and leave behind open-source software that continues to create value?**
-
-Everything published here is intended to be practical, reproducible, and open for improvement.
+我是伊斯特思百德，一名独立游戏开发者、AI 创作者与小说作者，也是应用统计学专业的学生。我享受把想法变成真正可体验的作品，并持续探索人工智能、互动设计、数据分析与故事创作之间的可能性。
